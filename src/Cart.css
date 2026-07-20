@@ -1,0 +1,28 @@
+.page{
+    background-color: rgb(233, 230, 225);
+    height:100vh;
+
+}
+
+.heading{
+    color:blue
+    ma
+}
+
+.po{
+    color: red;
+    background-color: rgb(102, 198, 236);
+    margin-left: 400px;
+    margin-right: 400px;
+    border: 1px solid black;
+    border-radius: 50px;
+    margin-bottom:8px;
+}
+.ca{
+    background-color:rgb(126, 126, 233);
+    margin-left: 300px;
+    margin-right: 300px;
+    border: 1px solid black;
+    border-radius: 50px;
+    margin-bottom:8px;
+}
